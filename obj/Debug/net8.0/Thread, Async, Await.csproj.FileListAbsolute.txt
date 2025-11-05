@@ -1,0 +1,15 @@
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\bin\Debug\net8.0\Thread, Async, Await.exe
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\bin\Debug\net8.0\Thread, Async, Await.deps.json
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\bin\Debug\net8.0\Thread, Async, Await.runtimeconfig.json
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\bin\Debug\net8.0\Thread, Async, Await.dll
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\bin\Debug\net8.0\Thread, Async, Await.pdb
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\obj\Debug\net8.0\Thread, Async, Await.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\obj\Debug\net8.0\Thread, Async, Await.AssemblyInfoInputs.cache
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\obj\Debug\net8.0\Thread, Async, Await.AssemblyInfo.cs
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\obj\Debug\net8.0\Thread, Async, Await.csproj.CoreCompileInputs.cache
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\obj\Debug\net8.0\Thread, Async, Await.sourcelink.json
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\obj\Debug\net8.0\Thread, Async, Await.dll
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\obj\Debug\net8.0\refint\Thread, Async, Await.dll
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\obj\Debug\net8.0\Thread, Async, Await.pdb
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\obj\Debug\net8.0\Thread, Async, Await.genruntimeconfig.cache
+C:\Users\Vito\Desktop\apa101\Thread, Async, Await\obj\Debug\net8.0\ref\Thread, Async, Await.dll
